@@ -1,0 +1,9 @@
+@use 'variables' as v;
+
+@mixin respond($bp) {
+  @if $bp == md {
+    @media (min-width: v.$bp-md) { @content; }
+  } @else if $bp == lg {
+    @media (min-width: v.$bp-lg) { @content; }
+  }
+}
